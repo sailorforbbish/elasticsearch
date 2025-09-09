@@ -1,0 +1,13 @@
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+  <servlet>
+    <servlet-name>TestEs</servlet-name>
+    <servlet-class>com.brtest.javaagent.rpc.elasticsearch.TestEs</servlet-class>
+    <async-supported>true</async-supported>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>TestEs</servlet-name>
+    <url-pattern>/TestEs</url-pattern>
+  </servlet-mapping>
+</web-app>
